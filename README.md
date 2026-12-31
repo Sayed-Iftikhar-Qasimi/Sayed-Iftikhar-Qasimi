@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Sayed Iftikhar Qasimi 👋
 
-<!--
-**Sayed-Iftikhar-Qasimi/Sayed-Iftikhar-Qasimi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Machine Learning Engineer | BS AI Student**
 
-Here are some ideas to get you started:
+## About me
+I'm studying Artificial Intelligence at **Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology (PAF-IAST)**.
+I build practical projects with Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python · C++ · Data Analysis · Machine Learning · Git · Streamlit
+
+## Featured project
+**[StockSense](https://github.com/Sayed-Iftikhar-Qasimi/StockSense-Data-Analysis-Project)**: inventory, sales analysis and waste prevention app
+
+## Contact
+📧 iftikharqasimi342@gmail.com
